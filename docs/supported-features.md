@@ -4,7 +4,7 @@
 
 > [!WARNING]
 > This driver is **beta / experimental**. Only entries marked ✅ have been
-> verified by printing on a real SC-P900. Everything else is implemented from
+> verified by printing on a real SC-P900 or SC-P700. Everything else is implemented from
 > Epson's driver data but has not been printed yet. Reports are welcome.
 
 Legend: ✅ tested on hardware · 🟡 implemented, untested · ❌ not implemented
@@ -14,7 +14,7 @@ Legend: ✅ tested on hardware · 🟡 implemented, untested · ❌ not implemen
 | Model | Status |
 |---|---|
 | Epson SureColor SC-P900 | ✅ |
-| Epson SureColor SC-P700 | 🟡 same protocol and data family, never printed |
+| Epson SureColor SC-P700 | ✅ community-verified (A4, Standard quality, `NoColorAdjustment`; [#1](https://github.com/colorcube/epson-p900-escpr-cups/issues/1)) |
 
 ## Connections
 
@@ -90,7 +90,7 @@ requested level to the nearest allowed one (table from Epson's driver data).
 
 | Status | CUPS `PrintQuality` | Description |
 |---|---|---|
-| 🟡 | `Normal` | Standard (720 x 720 dpi) |
+| ✅ | `Normal` | Standard (720 x 720 dpi) |
 | 🟡 | `Fine` | Fine (1440 x 720 dpi) |
 | ✅ | `High` | High Quality Photo (1440 x 1440 dpi) |
 | 🟡 | `Max` | Max Quality SuperPhoto (5760 x 1440 dpi) |

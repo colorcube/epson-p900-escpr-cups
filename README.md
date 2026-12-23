@@ -1,7 +1,7 @@
 # Epson SureColor SC-P900 Cups Printer Driver for High Quality Output
 
 A native **Rust** Linux CUPS driver (`rastertop900escpr`) for the **Epson SureColor
-SC-P900** (and, untested, the **SC-P700**) that drives the printer the same way
+SC-P900** and **SC-P700** that drives the printer the same way
 Epson's official Windows and macOS drivers do: color management with Epson's
 paper-specific ICC profiles via `liblcms2` on the host, band-wise streaming
 (the uncompressed page is never held in memory; only the `RHV2`-compressed
@@ -14,10 +14,13 @@ printer.
 > **Beta / experimental.** Verified on a real SC-P900 so far: plain paper and
 > Epson Photo Paper Glossy from the rear sheet feeder, A4, quality "High",
 > Epson ICC color management, Advanced B&W Photo, Black Enhance Overcoat, plus
-> custom media NVRAM slot discovery. The job header is byte-identical to Epson
-> Print Layout for all captured modes. Everything else is implemented from
-> Epson's driver data but has not been printed yet – see
-> [docs/supported-features.md](docs/supported-features.md).
+> custom media NVRAM slot discovery. Community-verified on a real SC-P700: A4,
+> Standard quality (`Normal`), `NoColorAdjustment` with external ICC management
+> (darktable) matching the official Windows driver
+> ([#1](https://github.com/colorcube/epson-p900-escpr-cups/issues/1)). The job
+> header is byte-identical to Epson Print Layout for all captured modes.
+> Everything else is implemented from Epson's driver data but has not been
+> printed yet – see [docs/supported-features.md](docs/supported-features.md).
 
 ## Results
 

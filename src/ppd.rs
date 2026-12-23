@@ -395,7 +395,7 @@ pub fn render_feature_table() -> String {
     let tested_media = ["PlainPaper", "PhotoPaperGlossy", "Baryta"];
     let tested_slots = ["Rear"];
     let tested_sizes = ["A4"];
-    let tested_quality = ["High"];
+    let tested_quality = ["Normal", "High"];
     let tested_color = [
         "EpsonICC",
         "NoColorAdjustment",
@@ -416,7 +416,8 @@ pub fn render_feature_table() -> String {
         "> This driver is **beta / experimental**. Only entries marked ✅ have been".to_string(),
     );
     l.push(
-        "> verified by printing on a real SC-P900. Everything else is implemented from".to_string(),
+        "> verified by printing on a real SC-P900 or SC-P700. Everything else is implemented from"
+            .to_string(),
     );
     l.push("> Epson's driver data but has not been printed yet. Reports are welcome.".to_string());
     l.push(String::new());
@@ -430,7 +431,7 @@ pub fn render_feature_table() -> String {
     l.push("|---|---|".to_string());
     l.push(format!("| Epson SureColor SC-P900 | {ok} |"));
     l.push(format!(
-        "| Epson SureColor SC-P700 | {untested} same protocol and data family, never printed |"
+        "| Epson SureColor SC-P700 | {ok} community-verified (A4, Standard quality, `NoColorAdjustment`; [#1](https://github.com/colorcube/epson-p900-escpr-cups/issues/1)) |"
     ));
     l.push(String::new());
     l.push("## Connections".to_string());
